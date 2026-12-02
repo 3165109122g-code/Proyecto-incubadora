@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.spyproject/
+.ipynb_checkpoints/
+.vscode/
+.env
+.DS_Store
+Thumbs.db
+~$*
+resultados/generados/
